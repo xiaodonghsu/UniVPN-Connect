@@ -1,6 +1,6 @@
 # UniVPN-Connect
 
-一个用于在 Windows 上自动点击 UniVPN 客户端“连接”按钮的轻量脚本。此项目会在运行时记录日志到 `logs/univpn.log`，并可通过 PyInstaller 打包成单个可执行文件。
+Windows UniVPN 自动连接程序。此项目会在运行时记录日志到 `logs/univpn.log`，并可通过 PyInstaller 打包成单个可执行文件。
 
 **主要文件**
 - `univpn-connect.py`: 项目主脚本，查找 UniVPN 窗口并触发“连接”按钮。
