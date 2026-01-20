@@ -1,0 +1,12 @@
+[project]
+name = "univpn-connect"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "psutil>=7.2.1",
+    "pyinstaller>=6.18.0",
+    "pywin32>=311",
+    "pywinauto>=0.6.9",
+]
